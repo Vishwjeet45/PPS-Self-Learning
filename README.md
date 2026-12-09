@@ -3,10 +3,15 @@ Welcome to my repository for the Programming Through Problem Solving (PPS) cours
 Student Details
 
 Student Name: Vishwjeet Dasmale
+
 Roll Number / PRN: 31
+
 Course Name: Programming Through Problem Solving (PPS)
+
 Branch / Department: CSE - Data Science / First Year (Division F)
+
 Academic Year: 2026-2027
+
 Repository Structure
 
 assignment1.c - AI Coding Tutor & Error Debugging (all fixes)
