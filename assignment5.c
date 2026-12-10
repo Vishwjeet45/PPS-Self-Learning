@@ -1,8 +1,5 @@
-/* Assignment 5 - Assignment 3 program with AI-generated line-by-line comments.
-   Safe-coding fixes used: NULL check after fopen, scanf("%49s") to avoid
-   buffer overflow, and fclose after every fopen. */
-#include <stdio.h>   // Standard I/O library: printf, scanf, FILE, fopen, fprintf, fgets, fclose
 
+   
 int main() {                        // Program execution starts here
     int n = 3;                      // Total number of students whose records we will store
     int rollNo;                     // Holds one student's roll number (whole number)
