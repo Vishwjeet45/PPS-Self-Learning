@@ -1,5 +1,13 @@
 #include <stdio.h>
 
+/* Assignment 3 - Store the records of 3 students in a file using a loop.
+   Safe-coding fixes used in this program:
+   1. NULL check after each fopen: stops the program if the file cannot open.
+   2. scanf("%49s", name): limits input to 49 characters to avoid overflow.
+   3. Enter a different roll number for each student; the loop stores
+      one record per line and fgets reads them back until end of file.
+   4. fclose after every fopen: saves the data and releases the file. */
+
 int main() {
     int n = 3;
     int rollNo;
