@@ -1,5 +1,12 @@
 #include <stdio.h>
 
+/* Assignment 2 - Write a student record to a file, then read it back.
+   Safe-coding fixes used in this program:
+   1. NULL check after fopen: stops the program if the file cannot open.
+   2. scanf("%49s", name): limits input to 49 characters so the
+      50-character array cannot overflow.
+   3. fclose after every fopen: saves the data and releases the file. */
+
 int main() {
     int rollNo;
     char name[50];
