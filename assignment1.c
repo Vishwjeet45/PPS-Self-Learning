@@ -1,41 +1,30 @@
 #include <stdio.h>
 
+/* Assignment 1 - all three fixed snippets combined in one program. */
+
 int main() {
-    int n = 3;
-    int rollNo;
-    char name[50];
-    float marks;
+    /* ---- Snippet A: syntax errors fixed ---- */
+    int age;                          /* FIX: added missing semicolon */
+    printf("Enter your age: ");
+    scanf("%d", &age);                /* FIX: added & (address of age) */
+    printf("Your age is %d\n\n", age);
 
-    FILE *file = fopen("class_records.txt", "w");
-    if (file == NULL) {
-        printf("Error opening file for writing!\n");
-        return 1;
+    /* ---- Snippet B: logical error fixed ---- */
+    int marks = 35;
+    printf("Checking student result...\n");
+    if (marks >= 40) {                /* FIX: was "marks = 40" (assignment, always true) */
+        printf("Student has passed!\n\n");
+    } else {
+        printf("Student has failed.\n\n");
     }
-    printf("--- Enter Details for %d Students ---\n", n);
-    for (int i = 0; i < n; i++) {
-        printf("\nStudent %d:\n", i + 1);
-        printf("Enter Roll Number: ");
-        scanf("%d", &rollNo);
-        printf("Enter Name: ");
-        scanf("%49s", name);
-        printf("Enter Marks: ");
-        scanf("%f", &marks);
-        fprintf(file, "Roll: %d | Name: %s | Marks: %.2f\n",
-                rollNo, name, marks);
-    }
-    fclose(file);
-    printf("\nAll 3 records successfully written to 'class_records.txt'!\n\n");
 
-    file = fopen("class_records.txt", "r");
-    if (file == NULL) {
-        printf("Error opening file for reading!\n");
-        return 1;
+    /* ---- Snippet C: infinite loop fixed ---- */
+    int count = 5;
+    printf("Starting countdown:\n");
+    while (count > 0) {
+        printf("Count: %d\n", count);
+        count--;                      /* FIX: was "count++" (loop never ended) */
     }
-    printf("--- Reading Records from class_records.txt ---\n");
-    char buffer[150];
-    while (fgets(buffer, sizeof(buffer), file) != NULL) {
-        printf("%s", buffer);
-    }
-    fclose(file);
+    printf("Done!\n");
     return 0;
 }
